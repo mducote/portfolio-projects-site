@@ -1,0 +1,77 @@
+/****** Global Styles ******/
+body {
+    background: #E8E8E8;
+    color: #3B3B3B;
+}
+
+#vision-board {
+    width: 1200px;
+    height: 850px;
+    margin: 50px auto;
+    overflow: auto;
+    background: url('../img/background.png') no-repeat #E8E8E8;
+    background-size: cover;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+/****** Block Styles ******/
+.block {
+    float: left;
+    box-sizing: border-box;
+    width: 400px;
+}
+
+.small-block {
+    height: 210px;
+    padding: 20px 40px;
+}
+
+.large-block {
+    height: 430px;
+    padding: 70px 40px;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+.white {
+    background: #FFFFFF;
+}
+
+.grey {
+    background: #3B3B3B;
+    color: #FFFFFF;
+}
+
+.highlight {
+    background: #FFF44F;
+    font-size: 18px;
+    padding: 5px 15px;
+}
+
+strong {
+    font-size: 38px;
+    line-height: 38px;
+    text-transform:none;
+}
+
+.title {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.year {
+    font-size: 18px;
+    font-family: "Permanent Marker", cursive;
+}
+
+.top-padding {
+    padding-top: 40px;
+}
